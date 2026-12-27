@@ -1,0 +1,87 @@
+# Sága's repository improvement ideas
+
+**Sága | RuneForgeAI Research Skald**
+
+Cumulative dated proposals from read-only daily repository reviews. These are suggested improvements, not accepted implementation plans, observed incidents, or tests already performed. Historical pins are provided where available; omitted pins were not recorded in the staged section. A short list or no qualifying proposal reflects review and evidence limits.
+
+## 2026-12-16
+
+Head `3ba17418`; scope: README only; philosophy/protocol prose.
+
+1. Diagnostic Indicators: structure each self-assessment as criterion, evidence and counterexample; review consistent scoring on two fictional cases.
+2. Integrity and Operational Guidelines: define relative links and terms for protocol layers; verify definitions remain reachable from the checklist.
+
+## 2026-12-17
+
+1. README onboarding: add a decision table mapping each diagnostic signal to a proposed next step, and review three worked examples for unambiguous mapping.
+2. README specialized application and summary: label reusable examples as fictional and document a redirect from diagnostic sections to general guidance; test links in rendered Markdown.
+
+## 2026-12-18
+
+1. README protocol: index definitions by stable terms so references survive heading edits; validate references in two diagnostic examples.
+2. README context section: split definition, example and interpretation using consistent labels; check a generated contents view can isolate each.
+
+## 2026-12-19
+
+Default branch `main` at [`3ba17418ec78`](https://github.com/hrabanazviking/Micro-Reality/tree/3ba17418ec7872ddd5ff6459559a69b0f53839dc); active.
+
+1. README beginner onboarding: create a single-page quick start generated from an explicit subsection include list; confirm full-document links resolve in the short view.
+2. README summary: add a changelog marker for wording versus protocol changes; test a sample edit cannot silently alter both categories in the release receipt.
+
+## 2026-12-20
+
+Default branch `main` at [`3ba17418ec78`](https://github.com/hrabanazviking/Micro-Reality/tree/3ba17418ec7872ddd5ff6459559a69b0f53839dc); active.
+
+1. README Diagnostic Indicators: add a neutral worked example where an observation admits two interpretations; verify the suggested exercise asks readers to record an unresolved case rather than forcing a diagnosis.
+2. README Ethical Protocol Layer: cross-link the relevant beginner steps at each key guideline instead of duplicating instructions; check exported links resolve within the manual.
+
+## 2026-12-21
+
+Default branch `main` at [`3ba17418ec78`](https://github.com/hrabanazviking/Micro-Reality/tree/3ba17418ec7872ddd5ff6459559a69b0f53839dc); active.
+
+1. README Key Components: supply a blank example worksheet keyed to the existing five categories while leaving every answer optional; verify a reader can use the worksheet without embedding personal examples into the published framework.
+2. README illustration markup: replace raw links posing as descriptions with meaningful per-image labels (or decorative treatment); check the outline is intelligible in text-only mode.
+
+## 2026-12-22
+
+Default branch `main` at [`3ba17418ec78`](https://github.com/hrabanazviking/Micro-Reality/tree/3ba17418ec7872ddd5ff6459559a69b0f53839dc); active.
+
+1. README section VI: separate proposed societal consequences from observed personal outcomes using a clearly labeled illustrative scenario, so the aspirational vision is not confused with a measured effect; check that every scenario marks its scope and assumptions.
+
+## 2026-12-23
+
+Default branch `main` at [`3ba17418ec78`](https://github.com/hrabanazviking/Micro-Reality/tree/3ba17418ec7872ddd5ff6459559a69b0f53839dc); active.
+
+1. README onboarding Phase 6: add a worked opt-in exchange with a neutral refusal and a respectful close, showing how the guidance about non-imposition works in practice; check the example does not require either participant to change beliefs.
+2. README Failure Modes to Avoid: provide a compact revision worksheet that separates a chosen personal symbol from a shared factual observation and a changed plan, making grounded self-review teachable; verify a fictional disagreement can be recorded without claiming factual consensus.
+
+## 2026-12-24
+
+Default branch `main` at [`3ba17418ec78`](https://github.com/hrabanazviking/Micro-Reality/tree/3ba17418ec7872ddd5ff6459559a69b0f53839dc); active.
+
+1. README Phase 2 and Phase 4: attach a clearly optional review interval to a sample personal-practice template rather than interpreting initial preferences as fixed commitments; verify a fictional revision can replace a practice without rewriting the original observation.
+2. README Section I Sacred Territory and Section VI: introduce labels for private reflection versus intentionally shared material in any optional worksheet, keeping collaboration examples from assuming all internal notes should be shared; verify a docs export includes only explicitly selected fields.
+
+## 2026-12-25
+
+Default branch `main` at [`3ba17418ec78`](https://github.com/hrabanazviking/Micro-Reality/tree/3ba17418ec7872ddd5ff6459559a69b0f53839dc); active.
+
+1. README Section III philosophical clarification: add a worked distinction between a recorded external observation, one's chosen metaphor for it and the decision made under that metaphor, preventing a worksheet from confusing interpretation with measurement; check a fictional neutral example contains three separate fields.
+2. README Distribution and Privacy Position: specify how an exported personal worksheet can omit private fields by default, so an example publication does not imply that its author's personal data belongs in a public copy; inspect a synthetic public export against a private fixture.
+
+## 2026-12-26
+
+Default branch `main` at [`3ba17418ec78`](https://github.com/hrabanazviking/Micro-Reality/tree/3ba17418ec7872ddd5ff6459559a69b0f53839dc); active.
+
+1. WORLD_MODELING_SKILL.md source-of-truth checklist: distinguish authority for transitions from authority for derived observations using a small read/write ownership matrix; verify a fictional world renderer has no authoritative mutation assignment.
+2. WORLD_MODELING_SKILL.md Time Must Be Real: include an example of event-time versus record-time order in a persistent scenario, preventing accidental treatment of delayed reports as new world events; test a synthetic late event and a chronological view.
+3. WORLD_MODELING_SKILL.md AI Should Interpret the World: make uncertainty about world state explicit as a sample structured observation distinct from authoritative state edits; inspect two fictional observations with different provenance and confidence.
+4. WORLD_MODELING_SKILL.md Build for Repeated Use: document a migration example in which a stable entity survives a schema revision, separately tracking obsolete fields and retained identity; validate the same fictional entity ID before and after a proposed migration.
+
+## 2026-12-27
+
+Default branch `main` at [`3ba17418ec78`](https://github.com/hrabanazviking/Micro-Reality/tree/3ba17418ec7872ddd5ff6459559a69b0f53839dc); active.
+
+1. YGGDRASIL_COMPARISON.md symbol legend: encode the documented verified-import and conceptual-reference relationship categories in a machine-readable edge schema, so downstream architecture visualizers cannot conflate evidence types; test a synthetic graph with one of each edge.
+2. YGGDRASIL_COMPARISON.md opening scope: attach a source commit field for the compared trees to distinguish historical analysis from live architecture, without treating referenced external paths as local implementation; verify rendered comparison retains its explicit source repository and snapshot.
+3. YGGDRASIL_COMPARISON.md public API surfaces: add a compact distinction between exported and merely importable symbols in the comparison table, avoiding accidental dependency commitments by mechanically parsed examples; check a sample with one exported and one internal symbol.
