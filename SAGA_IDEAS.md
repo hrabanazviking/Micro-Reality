@@ -85,3 +85,16 @@ Default branch `main` at [`3ba17418ec78`](https://github.com/hrabanazviking/Micr
 1. YGGDRASIL_COMPARISON.md symbol legend: encode the documented verified-import and conceptual-reference relationship categories in a machine-readable edge schema, so downstream architecture visualizers cannot conflate evidence types; test a synthetic graph with one of each edge.
 2. YGGDRASIL_COMPARISON.md opening scope: attach a source commit field for the compared trees to distinguish historical analysis from live architecture, without treating referenced external paths as local implementation; verify rendered comparison retains its explicit source repository and snapshot.
 3. YGGDRASIL_COMPARISON.md public API surfaces: add a compact distinction between exported and merely importable symbols in the comparison table, avoiding accidental dependency commitments by mechanically parsed examples; check a sample with one exported and one internal symbol.
+
+## 2026-12-28
+
+Default branch `main` at [`09be5b8948f7`](https://github.com/hrabanazviking/Micro-Reality/tree/09be5b8948f72b6bb00562bc02807a8091bb13bf); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: documentation/skills; pinned actual text reviewed.
+
+1. WORLD_MODELING_SKILL.md Mutation Must Be Disciplined: add a worked conflict case with two valid stale proposals against one world revision and an explicit retry/rebase decision, so an agent does not silently overwrite the other transition; test compare-and-set with synthetic entity state.
+2. WORLD_MODELING_SKILL.md Invariants Protect Reality: define a distinction between deployment-time schema migration checks and per-event invariants, so expensive whole-world checks do not accidentally sit on every hot-path mutation; verify toy inventory transitions and migration scenario separately.
+3. WORLD_MODELING_SKILL.md Derived State Should Be Derived: add a worked cached read-model invalidation example with source revision and observable stale marker instead of treating lagged projections as canonical state; test two sequential updates with one delayed cache refresh.
+4. WORLD_MODELING_SKILL.md Phase 4 Prove the World Still Holds: provide a stateful metamorphic fixture for independent events applied in either order, identifying cases where order should matter explicitly; check two fictional unrelated entity changes and conflicting same-entity changes.
+
+Limitations: Read-only pinned source and cumulative proposal comparison; proposals only; no tests run.
