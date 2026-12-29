@@ -98,3 +98,15 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: documentation
 4. WORLD_MODELING_SKILL.md Phase 4 Prove the World Still Holds: provide a stateful metamorphic fixture for independent events applied in either order, identifying cases where order should matter explicitly; check two fictional unrelated entity changes and conflicting same-entity changes.
 
 Limitations: Read-only pinned source and cumulative proposal comparison; proposals only; no tests run.
+
+## 2026-12-29
+
+Default branch `main` at [`ce35d4916de5`](https://github.com/hrabanazviking/Micro-Reality/tree/ce35d4916de548f5b18de0278e49948c28014da0); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code architecture skill: WORLD_MODELING_SKILL.md.
+
+1. WORLD_MODELING_SKILL.md Delayed Consequences Must Be Supported: include a cancellation example where a scheduled effect is invalidated by a subsequent event, not merely skipped by elapsed time; validate a toy serialized timeline.
+2. WORLD_MODELING_SKILL.md Entities Need Stable Identity: show a rename and a separate newly created entity with the reused old display name; validate persistent references remain distinct.
+3. WORLD_MODELING_SKILL.md Persistence Is Part of Reality: document an interrupted snapshot write preserving the previous complete version as a recoverable checkpoint; check a fictional before/after state receipt.
+
+Limitations: Static source review only; no tests executed or code changed.
