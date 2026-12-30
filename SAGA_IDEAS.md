@@ -110,3 +110,23 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code arch
 3. WORLD_MODELING_SKILL.md Persistence Is Part of Reality: document an interrupted snapshot write preserving the previous complete version as a recoverable checkpoint; check a fictional before/after state receipt.
 
 Limitations: Static source review only; no tests executed or code changed.
+
+
+## 2026-12-30
+
+Default branch `main` at [`ecee52355655`](https://github.com/hrabanazviking/Micro-Reality/tree/ecee5235565516c3e53da70ef25f9a617143801a); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Pinned static review: elder_futhark.yaml, style_kenning_patterns.yaml; cumulative SAGA_IDEAS.md reviewed.
+
+1. **elder_futhark.yaml runes** — Add a schema checker for unique rune name and symbol as distinct keys, leaving transliteration as descriptive metadata.
+   - Payoff: Prevents lookup ambiguities and accidental omissions in random draws.
+   - Check: Synthetic duplicate-symbol and duplicate-name tests.
+2. **elder_futhark.yaml mechanics.draw_method** — Expose explicit ordered mapping from d24 result to rune identity while preserving original descriptive method.
+   - Payoff: A regenerated table can be verified without relying on incidental YAML traversal.
+   - Check: Check all 24 values each map to one distinct rune.
+3. **elder_futhark.yaml birth_effect and mystic_effect** — Add non-authoritative structured units and duration fields beside explanatory prose for future mechanical consumer validation.
+   - Payoff: Distinguishes narrative guidance from game-mechanic values.
+   - Check: Fixture one once-per-day effect, one next-roll effect and an intentionally narrative-only entry.
+
+Coverage note: Data/lookup and schema proposals only; no runtime project reviewed.
+
