@@ -130,3 +130,19 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Pinned static
 
 Coverage note: Data/lookup and schema proposals only; no runtime project reviewed.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`46b5a6d4688f`](https://github.com/hrabanazviking/Micro-Reality/tree/46b5a6d4688f5c5d0bdc6b3a3c8dc6711a1f0e58); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **README.md Section IV Diagnostic Indicators** — Separate self-reported observations from suggested interpretation in a blank reusable worksheet
+   - Payoff: Readers can revise interpretation without rewriting observations
+   - Check: Inspect fictional example with uncertain meaning
+2. **README.md Section VIII Practical Onboarding** — Add optional checkpoint for revisiting a previously selected practice after a change in circumstances
+   - Payoff: Makes onboarding a revision process rather than a one-way checklist
+   - Check: Example new context and unchanged practice decision
+
+Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
