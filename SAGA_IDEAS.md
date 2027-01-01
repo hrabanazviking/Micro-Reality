@@ -146,3 +146,22 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinne
    - Check: Example new context and unchanged practice decision
 
 Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
+
+
+## 2027-01-01
+
+Default branch `main` at [`b37e0110a9c7`](https://github.com/hrabanazviking/Micro-Reality/tree/b37e0110a9c7c1acaa99fc2d319f39d0e952b12d); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **WORLD_MODELING_SKILL.md Causality Matters** — Interrupted transition: Add minimal toy multi-domain transition where first proposed change fails and dependent consequence must not be recorded as completed.
+   - Payoff: Distinguishes attempted events from committed world state.
+   - Check: Trace fictional transfer with rejected prerequisite..
+2. **WORLD_MODELING_SKILL.md Required Mental Model** — Visibility scope: Introduce a separate read-visibility column for public world facts versus individual character observations in the ownership worksheet.
+   - Payoff: Preserves distinctions between persistent fact and participant knowledge.
+   - Check: Two fictional characters observe different states without changing canon..
+3. **WORLD_MODELING_SKILL.md Reality Must Outlive the Current Prompt** — Compatibility restoration: Add restore comparison fixture showing a new model can render a different description while preserving exact same authoritative sorted state.
+   - Payoff: Separates narration variability from migration error.
+   - Check: Compare synthetic renderings and stable world-state digest..
+
+Coverage note: 3 qualifying public proposals; bounded sample, no code changes or tests executed.
